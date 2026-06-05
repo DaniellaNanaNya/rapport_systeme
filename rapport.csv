@@ -1,0 +1,32 @@
+INFORMATIONS MACHINE
+Champ;Valeur
+Machine;DESKTOP-N9647GM
+Système;Windows 10
+Architecture;AMD64
+Version Python;3.14.5
+Date;05/06/2026 18:16
+Adresse IP;192.168.56.1
+Disque libre;586 Go / 930 Go
+
+PORTS RÉSEAU
+Port;Statut
+80;Fermé
+443;Fermé
+22;Fermé
+3389;Fermé
+8080;Fermé
+
+PING RÉSEAU
+Cible;Statut
+Passerelle (192.168.1.1);Injoignable
+Passerelle alt (192.168.0.1);JOIGNABLE
+Google DNS (8.8.8.8);JOIGNABLE
+Cloudflare DNS (1.1.1.1);JOIGNABLE
+Google.com;JOIGNABLE
+
+MÉTÉO
+Champ;Valeur
+Ville;Évreux
+Température;18.3°C
+Vent;12.0 km/h
+Conditions;Couvert ☁️
